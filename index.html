@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Tic Tac Toe Pro</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎮 Tic Tac Toe Pro</h1>
+
+<div class="mode">
+
+<label>
+
+<input
+type="radio"
+name="mode"
+value="computer"
+checked>
+
+Player vs Computer
+
+</label>
+
+<label>
+
+<input
+type="radio"
+name="mode"
+value="player">
+
+Player vs Player
+
+</label>
+
+</div>
+
+<div class="scoreboard">
+
+<div class="card">
+
+<h3>X</h3>
+
+<p id="xScore">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Draw</h3>
+
+<p id="drawScore">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>O</h3>
+
+<p id="oScore">0</p>
+
+</div>
+
+</div>
+
+<h2 id="status">
+
+Player X Turn
+
+</h2>
+
+<div class="board">
+
+<div class="cell"
+data-index="0"></div>
+
+<div class="cell"
+data-index="1"></div>
+
+<div class="cell"
+data-index="2"></div>
+
+<div class="cell"
+data-index="3"></div>
+
+<div class="cell"
+data-index="4"></div>
+
+<div class="cell"
+data-index="5"></div>
+
+<div class="cell"
+data-index="6"></div>
+
+<div class="cell"
+data-index="7"></div>
+
+<div class="cell"
+data-index="8"></div>
+
+</div>
+
+<div class="buttons">
+
+<button
+id="restartBtn">
+
+🔄 Restart
+
+</button>
+
+<button
+id="newBtn">
+
+🆕 New Match
+
+</button>
+
+</div>
+
+</div>
+
+<div
+class="popup"
+id="popup">
+
+<div
+class="popup-content">
+
+<h2
+id="winnerText">
+
+Winner
+
+</h2>
+
+<button
+onclick="closePopup()">
+
+Continue
+
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+Developed by
+<b>Karanveer Singh</b>
+🚀
+
+</footer>
+
+<script
+src="script.js">
+
+</script>
+
+</body>
+
+</html>
